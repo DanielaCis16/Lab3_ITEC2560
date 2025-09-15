@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+    background-color: cornsilk;
+    font-size: 50px;
+}
+#real_alert{
+    color: #290505;
+    font-size: 25px;
+    background-color: red;
+    text-align: center;
+    border-style: dashed;
+    border-width: 5px;
+    margin: auto;
+    border-radius: 15px;
+}
+#test_only{
+    color: #042e04;
+    font-size: 35px;
+    border-style: double;
+    border-width: 5px;
+    border-color: black;
+    text-align: center;
+    background-color: lightgreen;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+.missile-link{
+    display: block;
+}

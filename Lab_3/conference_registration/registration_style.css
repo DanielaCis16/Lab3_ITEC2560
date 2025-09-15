@@ -1,0 +1,22 @@
+body {
+    background-color: plum;
+    font-family: "Neuton", serif;
+    font-style: italic;
+}
+.row {
+    font-style: normal;
+    font-family: "Saira Condensed", serif;
+}
+#t-shirt {
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+    text-align: left;
+}
+.header {
+
+    border-color: aquamarine;
+    border-style: solid;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
